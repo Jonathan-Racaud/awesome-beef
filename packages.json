@@ -158,7 +158,7 @@
     "description": "A program that peers into the PS1 Spyro games' data that converts it to easier viewing for analysis",
     "url": "https://github.com/FranklyGD/Spyro-Scope",
     "created_at": "2020-09-16T03:55:46Z",
-    "updated_at": "2026-10-29T00:07:04Z",
+    "updated_at": "2026-11-26T00:05:23Z",
     "beef_package_manager_compatible": true,
     "tags": [
       {
@@ -403,7 +403,7 @@
     "description": "A Beef binding for SDL3",
     "url": "https://github.com/Booklordofthedings/SDL3-Beef",
     "created_at": "2024-10-22T09:12:19Z",
-    "updated_at": "2026-11-06T11:00:02Z",
+    "updated_at": "2026-11-26T18:05:45Z",
     "beef_package_manager_compatible": true,
     "tags": [
       {
@@ -562,16 +562,6 @@
     "tags": []
   },
   {
-    "id": 261460469,
-    "name": "Quickmaths-Beef",
-    "owner": "mr0x13f",
-    "description": "Public domain Beef vector library",
-    "url": "https://github.com/mr0x13f/Quickmaths-Beef",
-    "created_at": "2020-05-05T12:26:42Z",
-    "updated_at": "2025-01-31T12:44:32Z",
-    "tags": []
-  },
-  {
     "id": 582547159,
     "name": "FunWithBeef",
     "owner": "maihd",
@@ -579,6 +569,16 @@
     "url": "https://github.com/maihd/FunWithBeef",
     "created_at": "2022-12-27T07:03:28Z",
     "updated_at": "2026-07-30T12:52:48Z",
+    "tags": []
+  },
+  {
+    "id": 261460469,
+    "name": "Quickmaths-Beef",
+    "owner": "mr0x13f",
+    "description": "Public domain Beef vector library",
+    "url": "https://github.com/mr0x13f/Quickmaths-Beef",
+    "created_at": "2020-05-05T12:26:42Z",
+    "updated_at": "2025-01-31T12:44:32Z",
     "tags": []
   },
   {
@@ -590,16 +590,6 @@
     "created_at": "2020-12-13T11:56:27Z",
     "updated_at": "2024-09-30T10:10:33Z",
     "beef_package_manager_compatible": true,
-    "tags": []
-  },
-  {
-    "id": 547587683,
-    "name": "try-beef",
-    "owner": "farism",
-    "description": "Try Beef Lang",
-    "url": "https://github.com/farism/try-beef",
-    "created_at": "2022-10-08T00:01:08Z",
-    "updated_at": "2026-05-07T20:57:39Z",
     "tags": []
   },
   {
@@ -622,6 +612,16 @@
     "created_at": "2021-06-02T18:53:24Z",
     "updated_at": "2026-07-09T05:32:33Z",
     "beef_package_manager_compatible": true,
+    "tags": []
+  },
+  {
+    "id": 547587683,
+    "name": "try-beef",
+    "owner": "farism",
+    "description": "Try Beef Lang",
+    "url": "https://github.com/farism/try-beef",
+    "created_at": "2022-10-08T00:01:08Z",
+    "updated_at": "2026-05-07T20:57:39Z",
     "tags": []
   },
   {
@@ -667,6 +667,16 @@
     "tags": []
   },
   {
+    "id": 261496299,
+    "name": "beef-utils",
+    "owner": "LauraRozier",
+    "description": null,
+    "url": "https://github.com/LauraRozier/beef-utils",
+    "created_at": "2020-05-05T14:34:22Z",
+    "updated_at": "2021-12-21T16:44:41Z",
+    "tags": []
+  },
+  {
     "id": 561232419,
     "name": "Bench",
     "owner": "farism",
@@ -678,13 +688,13 @@
     "tags": []
   },
   {
-    "id": 261496299,
-    "name": "beef-utils",
-    "owner": "LauraRozier",
-    "description": null,
-    "url": "https://github.com/LauraRozier/beef-utils",
-    "created_at": "2020-05-05T14:34:22Z",
-    "updated_at": "2021-12-21T16:44:41Z",
+    "id": 688714841,
+    "name": "AI2001_Category-Source_Code-SC-Beef",
+    "owner": "seanpm2001",
+    "description": "\ud83e\udde0\ufe0f\ud83d\udda5\ufe0f2\ufe0f\u20e3\ufe0f0\ufe0f\u20e3\ufe0f0\ufe0f\u20e3\ufe0f1\ufe0f\u20e3\ufe0f\ud83d\udcbe\ufe0f\ud83d\udcdc\ufe0f The sourceCode:Beef category for AI2001, containing Beef programming language datasets",
+    "url": "https://github.com/seanpm2001/AI2001_Category-Source_Code-SC-Beef",
+    "created_at": "2023-09-08T00:25:32Z",
+    "updated_at": "2023-09-08T22:57:30Z",
     "tags": []
   },
   {
@@ -696,16 +706,6 @@
     "created_at": "2020-05-01T22:27:02Z",
     "updated_at": "2021-12-21T16:45:11Z",
     "beef_package_manager_compatible": true,
-    "tags": []
-  },
-  {
-    "id": 688714841,
-    "name": "AI2001_Category-Source_Code-SC-Beef",
-    "owner": "seanpm2001",
-    "description": "\ud83e\udde0\ufe0f\ud83d\udda5\ufe0f2\ufe0f\u20e3\ufe0f0\ufe0f\u20e3\ufe0f0\ufe0f\u20e3\ufe0f1\ufe0f\u20e3\ufe0f\ud83d\udcbe\ufe0f\ud83d\udcdc\ufe0f The sourceCode:Beef category for AI2001, containing Beef programming language datasets",
-    "url": "https://github.com/seanpm2001/AI2001_Category-Source_Code-SC-Beef",
-    "created_at": "2023-09-08T00:25:32Z",
-    "updated_at": "2023-09-08T22:57:30Z",
     "tags": []
   },
   {
@@ -902,13 +902,24 @@
     ]
   },
   {
+    "id": 1476754226,
+    "name": "Stampede2D",
+    "owner": "LazyAlgorithm",
+    "description": "Deterministic, multi-threaded 2D rigid-body physics engine for Beef",
+    "url": "https://github.com/LazyAlgorithm/Stampede2D",
+    "created_at": "2026-11-29T15:14:04Z",
+    "updated_at": "2026-11-29T15:21:05Z",
+    "beef_package_manager_compatible": true,
+    "tags": []
+  },
+  {
     "id": 203406425,
     "name": "Beef",
     "owner": "beefytech",
     "description": "Beef Programming Language",
     "url": "https://github.com/beefytech/Beef",
     "created_at": "2019-08-20T15:43:32Z",
-    "updated_at": "2026-11-22T03:51:57Z",
+    "updated_at": "2026-11-30T03:56:50Z",
     "tags": [
       {
         "name": "0.43.5",
@@ -1253,7 +1264,7 @@
     "description": "Beef binding for sokol headers",
     "url": "https://github.com/kochol/sokol-beef",
     "created_at": "2021-02-25T10:19:45Z",
-    "updated_at": "2026-07-09T05:32:28Z",
+    "updated_at": "2026-11-28T05:15:02Z",
     "beef_package_manager_compatible": true,
     "tags": []
   },
@@ -1279,17 +1290,6 @@
     "tags": []
   },
   {
-    "id": 308128989,
-    "name": "Beef-Hash",
-    "owner": "LauraRozier",
-    "description": "BeefLang hash library, containing multiple hashing algorithms",
-    "url": "https://github.com/LauraRozier/Beef-Hash",
-    "created_at": "2020-10-28T20:08:26Z",
-    "updated_at": "2026-07-09T05:32:39Z",
-    "beef_package_manager_compatible": true,
-    "tags": []
-  },
-  {
     "id": 420464241,
     "name": "stb_beef",
     "owner": "EinScott",
@@ -1308,6 +1308,17 @@
     "url": "https://github.com/EinScott/json",
     "created_at": "2022-09-21T18:52:20Z",
     "updated_at": "2025-12-27T16:55:12Z",
+    "beef_package_manager_compatible": true,
+    "tags": []
+  },
+  {
+    "id": 308128989,
+    "name": "Beef-Hash",
+    "owner": "LauraRozier",
+    "description": "BeefLang hash library, containing multiple hashing algorithms",
+    "url": "https://github.com/LauraRozier/Beef-Hash",
+    "created_at": "2020-10-28T20:08:26Z",
+    "updated_at": "2026-07-09T05:32:39Z",
     "beef_package_manager_compatible": true,
     "tags": []
   },
@@ -1421,6 +1432,16 @@
     "tags": []
   },
   {
+    "id": 1411003255,
+    "name": "Sample.Beef.Chip8",
+    "owner": "netpyoung",
+    "description": "\u2328\ufe0f CHIP-8 emulator written in beeflang",
+    "url": "https://github.com/netpyoung/Sample.Beef.Chip8",
+    "created_at": "2026-10-08T22:09:10Z",
+    "updated_at": "2026-10-30T21:05:47Z",
+    "tags": []
+  },
+  {
     "id": 801288820,
     "name": "BeefGL",
     "owner": "disarray2077",
@@ -1429,16 +1450,6 @@
     "created_at": "2024-05-16T00:16:22Z",
     "updated_at": "2025-08-21T00:08:06Z",
     "beef_package_manager_compatible": true,
-    "tags": []
-  },
-  {
-    "id": 1411003255,
-    "name": "Sample.Beef.Chip8",
-    "owner": "netpyoung",
-    "description": "\u2328\ufe0f CHIP-8 emulator written in beeflang",
-    "url": "https://github.com/netpyoung/Sample.Beef.Chip8",
-    "created_at": "2026-10-08T22:09:10Z",
-    "updated_at": "2026-10-30T21:05:47Z",
     "tags": []
   },
   {
